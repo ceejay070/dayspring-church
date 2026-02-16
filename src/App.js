@@ -13,7 +13,7 @@ export default function DayspringWebsite() {
           <div className="nav-container">
             {/* Logo */}
             <div className="logo-container">
-              <img src="/logo.png" alt="DIM Logo" />
+              <img src={process.env.PUBLIC_URL + "/logo.png"} alt="DIM Logo" />
             </div>
 
             {/* Desktop Menu */}
@@ -24,7 +24,7 @@ export default function DayspringWebsite() {
               <a href="#ministries">Ministries</a>
               <a href="#events">Events</a>
               <a href="#contact">Contact</a>
-              <a href="#">Login</a>
+              <a href="https://your-admin-system.com/login" target="_blank" rel="noopener noreferrer">Login</a>
             </div>
 
             {/* Mobile menu button */}
@@ -43,7 +43,7 @@ export default function DayspringWebsite() {
             <a href="#ministries">Ministries</a>
             <a href="#events">Events</a>
             <a href="#contact">Contact</a>
-            <a href="#">Login</a>
+            <a href="https://your-admin-system.com/login" target="_blank" rel="noopener noreferrer">Login</a>
           </div>
         )}
       </nav>
@@ -233,7 +233,7 @@ export default function DayspringWebsite() {
             </div>
           </div>
           <div className="donation-buttons">
-            <a href="#" className="btn btn-gold">Give Online Now</a>
+            <a href="https://www.paypal.me/dayspringchurch" target="_blank" rel="noopener noreferrer" className="btn btn-gold">Give Online Now</a>
             <a href="#contact" className="btn btn-white">Other Ways to Give</a>
           </div>
           <p>
@@ -302,7 +302,7 @@ export default function DayspringWebsite() {
         <div className="container">
           <h3>Dayspring International Ministries</h3>
           <p>A Place Where Faith Comes Alive</p>
-          <p>© 2024 Dayspring International Ministries. All rights reserved.</p>
+          <p>© 2026 Dayspring International Ministries. All rights reserved.</p>
         </div>
       </footer>
     </div>
