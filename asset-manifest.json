@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/dayspring-church/static/css/main.5049f7a1.css",
+    "main.js": "/dayspring-church/static/js/main.589c7915.js",
+    "static/js/453.260fa19e.chunk.js": "/dayspring-church/static/js/453.260fa19e.chunk.js",
+    "index.html": "/dayspring-church/index.html",
+    "main.5049f7a1.css.map": "/dayspring-church/static/css/main.5049f7a1.css.map",
+    "main.589c7915.js.map": "/dayspring-church/static/js/main.589c7915.js.map",
+    "453.260fa19e.chunk.js.map": "/dayspring-church/static/js/453.260fa19e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5049f7a1.css",
+    "static/js/main.589c7915.js"
+  ]
+}
